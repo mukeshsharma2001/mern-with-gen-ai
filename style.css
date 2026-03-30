@@ -1,0 +1,107 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+}
+
+header{
+    background:#16263b;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:18px;
+    opacity:0.8;
+}
+
+.about-card{
+    background:white;
+    width:80%;
+    margin:40px auto;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.about-education{
+    width:80%;
+    margin:auto;
+    background:#cfe0ec;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.edu-box{
+    background:white;
+    margin:15px auto;
+    padding:15px;
+    width:60%;
+    border-radius:6px;
+}
+
+.about-skills{
+    width:80%;
+    margin:40px auto;
+    background:#f3e3b2;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.skill-box{
+    display:inline-block;
+    background:white;
+    padding:10px 20px;
+    margin:10px;
+    border-radius:5px;
+}
+
+.about-projects{
+    width:80%;
+    margin:40px auto;
+    background:#d7f1d9;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.project-box{
+    background:white;
+    margin:15px auto;
+    padding:15px;
+    width:60%;
+    border-radius:6px;
+}
+
+
+.about-contact{
+    width:80%;
+    margin:40px auto;
+    background:#e9d6f5;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.copyright{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#16263b;
+    color:white;
+}
